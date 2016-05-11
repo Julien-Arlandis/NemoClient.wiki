@@ -41,17 +41,17 @@ Le client Nemo, accessible à cette adresse http://news2.nemoweb.net, est la pre
 
 ### Charte JNTP
 
-Pour assurer une interopérabilité maximale entre les différents réseaux, le protocole JNTP repose sur quelques principes et conventions :
+Pour assurer une interopérabilité maximale entre les différents réseaux, le protocole JNTP repose sur quelques principes et conventions : 
 
-1. Principe d’homogénéité : les différences technologiques qui existent au sein des différents réseaux relayés par JNTP, ne doivent pas apparaître du point de vue des utilisateurs. Par exemple, l’utilisateur ne doit pas avoir à se soucier de la manière dont il va citer ou signer ses articles, en fonction de l’origine du groupe de discussion.
+1. **Principe d’homogénéité :** les différences technologiques qui existent au sein des différents réseaux relayés par JNTP, ne doivent pas apparaître du point de vue des utilisateurs. Par exemple, l’utilisateur ne doit pas avoir à se soucier de la manière dont il va citer ou signer ses articles, en fonction de l’origine du groupe de discussion.
 
-1. Principe de responsabilité : la compatibilité entre le réseau JNTP et les autres réseaux, doit être exclusivement assurée par ceux qui font transiter les articles à l’interface entre deux réseaux. Exemple : lorsqu’une passerelle relaie un article du réseau JNTP sur un autre réseau (ou l’inverse), elle doit opérer les transformations pour s’assurer de la mise en conformité avec les usages et les conventions techniques utilisées par ce réseau.
+1. **Principe de responsabilité :** la compatibilité entre le réseau JNTP et les autres réseaux, doit être exclusivement assurée par ceux qui font transiter les articles à l’interface entre deux réseaux. Exemple : lorsqu’une passerelle relaie un article du réseau JNTP sur un autre réseau (ou l’inverse), elle doit opérer les transformations pour s’assurer de la mise en conformité avec les usages et les conventions techniques utilisées par ce réseau.
 
-1. Principe de non retour : lorsqu’un article passe d’un réseau JNTP à un autre (ou l’inverse), l’article ne doit pas être réinjecté dans son réseau d’origine.
+1. **Principe de non retour :** lorsqu’un article passe d’un réseau JNTP à un autre (ou l’inverse), l’article ne doit pas être réinjecté dans son réseau d’origine.
 
-1. Séparation de la forme et du contenu : sur JNTP la forme et le contenu doivent être explicitement séparés par des balises standardisées.
+1. **Séparation de la forme et du contenu :** sur JNTP la forme et le contenu doivent être explicitement séparés par des balises standardisées.
 
-1. Principe d’intégrité : l’information contenue dans les balises d’un article diffusé sur JNTP, est normalisée pour être interprétée par des logiciels spécifiques (format latex, abc, …). Il incombe aux passerelles qui relaient ces balises sur d’autres réseaux, de s’assurer que le contenu de ces balises ne sera pas altéré par les citations en usage sur ce réseau. Si cette règle ne peut être rigoureusement appliquée, il convient de supprimer les balises au moment de l’injection sur le nouveau réseau ou de ne pas procéder à l’injection de l’article le cas échéant.
+1. **Principe d’intégrité :** l’information contenue dans les balises d’un article diffusé sur JNTP, est normalisée pour être interprétée par des logiciels spécifiques (format latex, abc, …). Il incombe aux passerelles qui relaient ces balises sur d’autres réseaux, de s’assurer que le contenu de ces balises ne sera pas altéré par les citations en usage sur ce réseau. Si cette règle ne peut être rigoureusement appliquée, il convient de supprimer les balises au moment de l’injection sur le nouveau réseau ou de ne pas procéder à l’injection de l’article le cas échéant.
 
 Un acteur technique du réseau JNTP reconnaît les principes qui régissent le bon fonctionnement du réseau JNTP et s’engage à mettre en œuvre tous les moyens pour les appliquer.
 
